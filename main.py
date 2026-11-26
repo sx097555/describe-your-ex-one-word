@@ -18,9 +18,9 @@ WORD = "Recalled"
 OUTPUT_PATH = "/output/entry.txt"
 
 WHY = (
-    "A recall is not a breakup, it is a manufacturer admitting the product "
-    "was defective. One word says the ex was faulty from the factory, "
-    "unsafe to keep, and already sent back."
+    "A recall is not a breakup, it is a warranty claim: the manufacturer "
+    "admitting the product was defective from the factory. One word says "
+    "the ex was faulty from the factory, unsafe to keep, and already sent back."
 )
 
 
